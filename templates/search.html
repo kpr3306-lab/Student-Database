@@ -1,0 +1,20 @@
+{% extends "base.html" %}
+{% block content %}
+<h2>Search Student</h2>
+<form method="POST">
+    <input type="text" name="query" placeholder="Enter Roll No or SAP ID" required>
+    <button type="submit">Search</button>
+</form>
+
+{% if student %}
+<div class="card">
+    <h3>Student Found:</h3>
+    <p><b>Name:</b> {{ student[1] }}</p>
+    <p><b>Roll No:</b> {{ student[2] }}</p>
+    <p><b>SAP ID:</b> {{ student[3] }}</p>
+    <p><b>Gender:</b> {{ student[4] }}</p>
+    <p><b>Course:</b> {{ student[5] }}</p>
+    <p><b>Stream:</b> {{ student[6] }}</p>
+</div>
+{% endif %}
+{% endblock %}
